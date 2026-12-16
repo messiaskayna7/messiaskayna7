@@ -1,6 +1,6 @@
 <!-- Banner -->
 <p align="center">
-  <img src="assets/capa-banner.png" alt="Banner do perfil de Messias Kaynã" width="100%" />
+  <img src="assets/banner-scarface.png" alt="Banner do perfil de Messias Kaynã" width="100%" />
 </p>
 
 <!-- Texto digitando -->
