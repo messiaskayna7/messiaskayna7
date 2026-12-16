@@ -5,7 +5,7 @@
 
 <!-- Texto digitando -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=700&size=28&duration=3000&pause=1000&color=C8102E&center=true&vCenter=true&width=640&lines=Construindo+meu+imp%C3%A9rio+em+c%C3%B3digo;Python+%7C+Django+%7C+HTML+%7C+CSS+%7C+JS;Do+Zero+ao+MEI+%E2%80%94+SaaS+com+IA;Buscando+est%C3%A1gio+em+TI" alt="Construindo meu império em código · Python | Django | HTML | CSS | JS · Do Zero ao MEI — SaaS com IA · Buscando estágio em TI" />
+  <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=700&size=28&duration=3000&pause=1000&color=C8102E&center=true&vCenter=true&width=640&lines=Construindo+meu+imp%C3%A9rio+em+c%C3%B3digo;Python+%7C+Django+%7C+HTML+%7C+CSS+%7C+JS;Buscando+est%C3%A1gio+em+TI" alt="Construindo meu império em código · Python | Django | HTML | CSS | JS · Buscando estágio em TI" />
 </p>
 
 <p align="center">
@@ -30,6 +30,10 @@
 
 <h2 align="center">🃏 O arsenal</h2>
 
+<p align="center">
+  <img src="assets/tony-estencil.png" alt="Estêncil em preto e branco de Tony Montana, de Scarface (1983)" width="220" />
+</p>
+
 <p align="center"><i>“Say hello to my little friends.”</i></p>
 
 <p align="center">
@@ -45,14 +49,15 @@
 
 <h2 align="center">💼 Os negócios da família</h2>
 
-<div align="center">
+<p align="center"><b>Portfólio pessoal</b> — sites sob medida feitos para clientes reais.</p>
 
-| Projeto | Descrição | Link |
-| :---: | :--- | :---: |
-| **Do Zero ao MEI** | SaaS com mentor de IA para microempreendedores | [Ver projeto](#) <!-- TODO: link do projeto --> |
-| **Portfólio** | Sites feitos para clientes reais | [Ver portfólio](#) <!-- TODO: link do portfólio --> |
-
-</div>
+<!-- TODO: trocar LINK_DO_PORTFOLIO pelo endereço do site e remover este comentário para o botão aparecer
+<p align="center">
+  <a href="LINK_DO_PORTFOLIO">
+    <img src="https://img.shields.io/badge/Visitar_o_portf%C3%B3lio-0D0D0D?style=for-the-badge&logo=googlechrome&logoColor=C8102E" alt="Visitar o portfólio" />
+  </a>
+</p>
+-->
 
 <p align="center"><img src="assets/divisor-palmeiras.svg" alt="" width="100%" /></p>
 
