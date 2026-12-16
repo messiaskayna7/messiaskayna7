@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="240" viewBox="0 0 800 240" role="img" aria-label="O mundo é seu — The world is yours. Scarface, Miami, 1983">
+  <defs>
+    <path id="anel" d="M150,120 m-92,0 a92,92 0 1,1 184,0 a92,92 0 1,1 -184,0"/>
+  </defs>
+  <rect width="800" height="240" rx="12" fill="#0D0D0D"/>
+  <rect x="7" y="7" width="786" height="226" rx="9" fill="none" stroke="#C8102E" stroke-width="1.5"/>
+
+  <!-- Globo -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="2">
+    <circle cx="150" cy="120" r="70"/>
+    <ellipse cx="150" cy="120" rx="35" ry="70"/>
+    <line x1="150" y1="50" x2="150" y2="190"/>
+    <path d="M89.4 85H210.6M89.4 155H210.6"/>
+  </g>
+  <line x1="80" y1="120" x2="220" y2="120" stroke="#C8102E" stroke-width="4"/>
+  <text font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="bold" fill="#FFFFFF" letter-spacing="3">
+    <textPath href="#anel" textLength="570" lengthAdjust="spacing">THE WORLD IS YOURS ✦ THE WORLD IS YOURS ✦</textPath>
+  </text>
+
+  <!-- Texto -->
+  <g font-family="Georgia, 'Times New Roman', serif">
+    <text x="300" y="68" font-size="14" fill="#C8102E" letter-spacing="6" font-weight="bold">MIAMI · 1983</text>
+    <text x="298" y="124" font-size="46" fill="#FFFFFF" font-weight="bold" letter-spacing="2">O MUNDO É SEU.</text>
+    <line x1="300" y1="144" x2="540" y2="144" stroke="#C8102E" stroke-width="3"/>
+    <text x="300" y="176" font-size="17" fill="#FFFFFF" font-style="italic">“The world is yours.” — Scarface (1983)</text>
+    <text x="300" y="206" font-size="15" fill="#FFFFFF" fill-opacity="0.75">Construindo o meu, uma linha de código por vez.</text>
+  </g>
+</svg>
